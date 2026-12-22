@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "关注整理 · V4",
+  "version": "4.0.0",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://space.bilibili.com/*"
+      ],
+      "js": [
+        "main.js"
+      ]
+    }
+  ],
+  "description": "按视频与动态更新时间筛选关注，支持断点续扫、本地备份和确认后批量取关。"
+}
